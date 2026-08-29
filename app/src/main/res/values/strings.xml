@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GPM Recovery</string>
+    <string name="app_title">Google Play Music Recovery</string>
+    <string name="ready">Ready.</string>
+</resources>

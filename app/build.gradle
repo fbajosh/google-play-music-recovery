@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.fbajosh.gpmrecovery'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.fbajosh.gpmrecovery'
+        minSdk 23
+        targetSdk 26
+        versionCode 1
+        versionName '1.0.0'
+    }
+}
